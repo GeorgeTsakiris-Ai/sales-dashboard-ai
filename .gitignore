@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+sales_charts.png
+insights.txt
+.DS_Store
